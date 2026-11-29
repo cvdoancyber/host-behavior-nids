@@ -1,0 +1,485 @@
+{
+  "alpha": 0.01,
+  "n_flows": 2827876,
+  "ambiguous_benign": 116756,
+  "unsupervised_by_day": {
+    "Tue": {
+      "FlowIF (baseline)": {
+        "pr_auc_clean": 0.1012,
+        "recall@fpr=1%_clean": 0.0,
+        "recall_by_attack@fpr=1%_clean": {
+          "FTP-Patator": 0.0,
+          "SSH-Patator": 0.0
+        },
+        "false_alert_groups_per_hour": 290.4,
+        "op_recall": 0.0,
+        "op_fpr_raw": 0.013,
+        "op_fpr_clean": 0.013,
+        "op_recall_by_attack": {
+          "FTP-Patator": 0.0,
+          "SSH-Patator": 0.0
+        }
+      },
+      "HostBehavior (ours)": {
+        "pr_auc_clean": 0.0973,
+        "recall@fpr=1%_clean": 0.019,
+        "recall_by_attack@fpr=1%_clean": {
+          "FTP-Patator": 0.0331,
+          "SSH-Patator": 0.0
+        },
+        "false_alert_groups_per_hour": 5.4,
+        "op_recall": 0.008,
+        "op_fpr_raw": 0.0122,
+        "op_fpr_clean": 0.0109,
+        "op_recall_by_attack": {
+          "FTP-Patator": 0.0,
+          "SSH-Patator": 0.0187
+        }
+      },
+      "HostBehavior static threshold": {
+        "pr_auc_clean": 0.0973,
+        "recall@fpr=1%_clean": 0.019,
+        "recall_by_attack@fpr=1%_clean": {
+          "FTP-Patator": 0.0331,
+          "SSH-Patator": 0.0
+        },
+        "false_alert_groups_per_hour": 95.3,
+        "op_recall": 0.062,
+        "op_fpr_raw": 0.0252,
+        "op_fpr_clean": 0.0234,
+        "op_recall_by_attack": {
+          "FTP-Patator": 0.0648,
+          "SSH-Patator": 0.0583
+        }
+      },
+      "HostBehavior without self-deviation": {
+        "pr_auc_clean": 0.0686,
+        "recall@fpr=1%_clean": 0.0,
+        "recall_by_attack@fpr=1%_clean": {
+          "FTP-Patator": 0.0,
+          "SSH-Patator": 0.0
+        },
+        "false_alert_groups_per_hour": 7.8,
+        "op_recall": 0.0,
+        "op_fpr_raw": 0.0042,
+        "op_fpr_clean": 0.0037,
+        "op_recall_by_attack": {
+          "FTP-Patator": 0.0,
+          "SSH-Patator": 0.0
+        }
+      },
+      "window_alert_load": {
+        "src": {
+          "window_fpr_static": 0.0024,
+          "window_fpr_adaptive": 0.0009,
+          "benign_alerts_per_hour_adaptive": 4.2,
+          "window_recall_adaptive": 0.0079
+        },
+        "dst": {
+          "window_fpr_static": 0.0006,
+          "window_fpr_adaptive": 0.0,
+          "benign_alerts_per_hour_adaptive": 0.2,
+          "window_recall_adaptive": 0.0
+        }
+      }
+    },
+    "Wed": {
+      "FlowIF (baseline)": {
+        "pr_auc_clean": 0.8331,
+        "recall@fpr=1%_clean": 0.1588,
+        "recall_by_attack@fpr=1%_clean": {
+          "DoS GoldenEye": 0.1832,
+          "DoS Hulk": 0.1363,
+          "DoS Slowhttptest": 0.9033,
+          "DoS slowloris": 0.3031,
+          "Heartbleed": 1.0
+        },
+        "false_alert_groups_per_hour": 270.9,
+        "op_recall": 0.1947,
+        "op_fpr_raw": 0.0196,
+        "op_fpr_clean": 0.0106,
+        "op_recall_by_attack": {
+          "DoS GoldenEye": 0.2056,
+          "DoS Hulk": 0.1686,
+          "DoS Slowhttptest": 0.9036,
+          "DoS slowloris": 0.5366,
+          "Heartbleed": 1.0
+        }
+      },
+      "HostBehavior (ours)": {
+        "pr_auc_clean": 0.9562,
+        "recall@fpr=1%_clean": 0.4156,
+        "recall_by_attack@fpr=1%_clean": {
+          "DoS GoldenEye": 0.9309,
+          "DoS Hulk": 0.3751,
+          "DoS Slowhttptest": 0.9998,
+          "DoS slowloris": 0.5549,
+          "Heartbleed": 0.0
+        },
+        "false_alert_groups_per_hour": 47.9,
+        "op_recall": 0.8865,
+        "op_fpr_raw": 0.0308,
+        "op_fpr_clean": 0.0157,
+        "op_recall_by_attack": {
+          "DoS GoldenEye": 1.0,
+          "DoS Hulk": 0.8846,
+          "DoS Slowhttptest": 0.9998,
+          "DoS slowloris": 0.6536,
+          "Heartbleed": 0.0909
+        }
+      },
+      "HostBehavior static threshold": {
+        "pr_auc_clean": 0.9562,
+        "recall@fpr=1%_clean": 0.4156,
+        "recall_by_attack@fpr=1%_clean": {
+          "DoS GoldenEye": 0.9309,
+          "DoS Hulk": 0.3751,
+          "DoS Slowhttptest": 0.9998,
+          "DoS slowloris": 0.5549,
+          "Heartbleed": 0.0
+        },
+        "false_alert_groups_per_hour": 116.5,
+        "op_recall": 0.9989,
+        "op_fpr_raw": 0.0353,
+        "op_fpr_clean": 0.0203,
+        "op_recall_by_attack": {
+          "DoS GoldenEye": 1.0,
+          "DoS Hulk": 0.9999,
+          "DoS Slowhttptest": 0.9998,
+          "DoS slowloris": 0.955,
+          "Heartbleed": 1.0
+        }
+      },
+      "HostBehavior without self-deviation": {
+        "pr_auc_clean": 0.9321,
+        "recall@fpr=1%_clean": 0.0074,
+        "recall_by_attack@fpr=1%_clean": {
+          "DoS GoldenEye": 0.0,
+          "DoS Hulk": 0.0,
+          "DoS Slowhttptest": 0.3381,
+          "DoS slowloris": 0.0,
+          "Heartbleed": 0.0
+        },
+        "false_alert_groups_per_hour": 48.6,
+        "op_recall": 0.9224,
+        "op_fpr_raw": 0.0309,
+        "op_fpr_clean": 0.016,
+        "op_recall_by_attack": {
+          "DoS GoldenEye": 1.0,
+          "DoS Hulk": 0.938,
+          "DoS Slowhttptest": 0.7734,
+          "DoS slowloris": 0.3075,
+          "Heartbleed": 0.9091
+        }
+      },
+      "window_alert_load": {
+        "src": {
+          "window_fpr_static": 0.0024,
+          "window_fpr_adaptive": 0.0017,
+          "benign_alerts_per_hour_adaptive": 7.6,
+          "window_recall_adaptive": 0.686
+        },
+        "dst": {
+          "window_fpr_static": 0.0009,
+          "window_fpr_adaptive": 0.0007,
+          "benign_alerts_per_hour_adaptive": 4.6,
+          "window_recall_adaptive": 0.0233
+        }
+      }
+    },
+    "Thu": {
+      "FlowIF (baseline)": {
+        "pr_auc_clean": 0.0186,
+        "recall@fpr=1%_clean": 0.0131,
+        "recall_by_attack@fpr=1%_clean": {
+          "Infiltration": 0.8056,
+          "Web Attack - Brute Force": 0.0,
+          "Web Attack - Sql Injection": 0.0,
+          "Web Attack - XSS": 0.0
+        },
+        "false_alert_groups_per_hour": 246.4,
+        "op_recall": 0.0131,
+        "op_fpr_raw": 0.0107,
+        "op_fpr_clean": 0.0109,
+        "op_recall_by_attack": {
+          "Infiltration": 0.8056,
+          "Web Attack - Brute Force": 0.0,
+          "Web Attack - Sql Injection": 0.0,
+          "Web Attack - XSS": 0.0
+        }
+      },
+      "HostBehavior (ours)": {
+        "pr_auc_clean": 0.1109,
+        "recall@fpr=1%_clean": 0.0,
+        "recall_by_attack@fpr=1%_clean": {
+          "Infiltration": 0.0,
+          "Web Attack - Brute Force": 0.0,
+          "Web Attack - Sql Injection": 0.0,
+          "Web Attack - XSS": 0.0
+        },
+        "false_alert_groups_per_hour": 42.8,
+        "op_recall": 0.0068,
+        "op_fpr_raw": 0.161,
+        "op_fpr_clean": 0.0135,
+        "op_recall_by_attack": {
+          "Infiltration": 0.4167,
+          "Web Attack - Brute Force": 0.0,
+          "Web Attack - Sql Injection": 0.0,
+          "Web Attack - XSS": 0.0
+        }
+      },
+      "HostBehavior static threshold": {
+        "pr_auc_clean": 0.1109,
+        "recall@fpr=1%_clean": 0.0,
+        "recall_by_attack@fpr=1%_clean": {
+          "Infiltration": 0.0,
+          "Web Attack - Brute Force": 0.0,
+          "Web Attack - Sql Injection": 0.0,
+          "Web Attack - XSS": 0.0
+        },
+        "false_alert_groups_per_hour": 84.2,
+        "op_recall": 0.3466,
+        "op_fpr_raw": 0.1668,
+        "op_fpr_clean": 0.0169,
+        "op_recall_by_attack": {
+          "Infiltration": 0.4444,
+          "Web Attack - Brute Force": 0.1015,
+          "Web Attack - Sql Injection": 0.0,
+          "Web Attack - XSS": 0.9187
+        }
+      },
+      "HostBehavior without self-deviation": {
+        "pr_auc_clean": 0.0992,
+        "recall@fpr=1%_clean": 0.0068,
+        "recall_by_attack@fpr=1%_clean": {
+          "Infiltration": 0.4167,
+          "Web Attack - Brute Force": 0.0,
+          "Web Attack - Sql Injection": 0.0,
+          "Web Attack - XSS": 0.0
+        },
+        "false_alert_groups_per_hour": 64.6,
+        "op_recall": 0.0072,
+        "op_fpr_raw": 0.1595,
+        "op_fpr_clean": 0.0094,
+        "op_recall_by_attack": {
+          "Infiltration": 0.4444,
+          "Web Attack - Brute Force": 0.0,
+          "Web Attack - Sql Injection": 0.0,
+          "Web Attack - XSS": 0.0
+        }
+      },
+      "window_alert_load": {
+        "src": {
+          "window_fpr_static": 0.0021,
+          "window_fpr_adaptive": 0.0013,
+          "benign_alerts_per_hour_adaptive": 5.5,
+          "window_recall_adaptive": 0.1562
+        },
+        "dst": {
+          "window_fpr_static": 0.0013,
+          "window_fpr_adaptive": 0.0006,
+          "benign_alerts_per_hour_adaptive": 3.5,
+          "window_recall_adaptive": 0.0
+        }
+      }
+    },
+    "Fri": {
+      "FlowIF (baseline)": {
+        "pr_auc_clean": 0.875,
+        "recall@fpr=1%_clean": 0.0757,
+        "recall_by_attack@fpr=1%_clean": {
+          "Bot": 0.0164,
+          "DDoS": 0.1683,
+          "PortScan": 0.0018
+        },
+        "false_alert_groups_per_hour": 264.2,
+        "op_recall": 0.0769,
+        "op_fpr_raw": 0.0786,
+        "op_fpr_clean": 0.0111,
+        "op_recall_by_attack": {
+          "Bot": 0.0179,
+          "DDoS": 0.1711,
+          "PortScan": 0.0018
+        }
+      },
+      "HostBehavior (ours)": {
+        "pr_auc_clean": 0.996,
+        "recall@fpr=1%_clean": 0.9939,
+        "recall_by_attack@fpr=1%_clean": {
+          "Bot": 0.2945,
+          "DDoS": 1.0,
+          "PortScan": 0.9976
+        },
+        "false_alert_groups_per_hour": 20.4,
+        "op_recall": 0.6513,
+        "op_fpr_raw": 0.0814,
+        "op_fpr_clean": 0.0053,
+        "op_recall_by_attack": {
+          "Bot": 0.2531,
+          "DDoS": 0.2278,
+          "PortScan": 0.9976
+        }
+      },
+      "HostBehavior static threshold": {
+        "pr_auc_clean": 0.996,
+        "recall@fpr=1%_clean": 0.9939,
+        "recall_by_attack@fpr=1%_clean": {
+          "Bot": 0.2945,
+          "DDoS": 1.0,
+          "PortScan": 0.9976
+        },
+        "false_alert_groups_per_hour": 45.6,
+        "op_recall": 0.9938,
+        "op_fpr_raw": 0.0865,
+        "op_fpr_clean": 0.0104,
+        "op_recall_by_attack": {
+          "Bot": 0.2434,
+          "DDoS": 1.0,
+          "PortScan": 0.998
+        }
+      },
+      "HostBehavior without self-deviation": {
+        "pr_auc_clean": 0.9964,
+        "recall@fpr=1%_clean": 0.9921,
+        "recall_by_attack@fpr=1%_clean": {
+          "Bot": 0.0005,
+          "DDoS": 1.0,
+          "PortScan": 0.9979
+        },
+        "false_alert_groups_per_hour": 22.2,
+        "op_recall": 0.5486,
+        "op_fpr_raw": 0.0815,
+        "op_fpr_clean": 0.005,
+        "op_recall_by_attack": {
+          "Bot": 0.0,
+          "DDoS": 0.0,
+          "PortScan": 0.9976
+        }
+      },
+      "window_alert_load": {
+        "src": {
+          "window_fpr_static": 0.0022,
+          "window_fpr_adaptive": 0.0013,
+          "benign_alerts_per_hour_adaptive": 5.4,
+          "window_recall_adaptive": 0.0531
+        },
+        "dst": {
+          "window_fpr_static": 0.0006,
+          "window_fpr_adaptive": 0.0005,
+          "benign_alerts_per_hour_adaptive": 3.3,
+          "window_recall_adaptive": 0.0307
+        }
+      }
+    }
+  },
+  "friday": {
+    "LightGBM (baseline, supervised)": {
+      "pr_auc_clean": 0.8314,
+      "recall@fpr=1%_clean": 0.3368,
+      "recall_by_attack@fpr=1%_clean": {
+        "Bot": 0.0225,
+        "DDoS": 0.7518,
+        "PortScan": 0.006
+      },
+      "false_alert_groups_per_hour": 183.5,
+      "op_recall": 0.3348,
+      "op_fpr_raw": 0.0329,
+      "op_fpr_clean": 0.0094,
+      "op_recall_by_attack": {
+        "Bot": 0.0225,
+        "DDoS": 0.7476,
+        "PortScan": 0.0058
+      }
+    },
+    "FlowIF (baseline)": {
+      "pr_auc_clean": 0.875,
+      "recall@fpr=1%_clean": 0.0757,
+      "recall_by_attack@fpr=1%_clean": {
+        "Bot": 0.0164,
+        "DDoS": 0.1683,
+        "PortScan": 0.0018
+      },
+      "false_alert_groups_per_hour": 264.2,
+      "op_recall": 0.0769,
+      "op_fpr_raw": 0.0786,
+      "op_fpr_clean": 0.0111,
+      "op_recall_by_attack": {
+        "Bot": 0.0179,
+        "DDoS": 0.1711,
+        "PortScan": 0.0018
+      }
+    },
+    "HostBehavior (ours)": {
+      "pr_auc_clean": 0.996,
+      "recall@fpr=1%_clean": 0.9939,
+      "recall_by_attack@fpr=1%_clean": {
+        "Bot": 0.2945,
+        "DDoS": 1.0,
+        "PortScan": 0.9976
+      },
+      "false_alert_groups_per_hour": 20.4,
+      "op_recall": 0.6513,
+      "op_fpr_raw": 0.0814,
+      "op_fpr_clean": 0.0053,
+      "op_recall_by_attack": {
+        "Bot": 0.2531,
+        "DDoS": 0.2278,
+        "PortScan": 0.9976
+      }
+    },
+    "HostBehavior static threshold": {
+      "pr_auc_clean": 0.996,
+      "recall@fpr=1%_clean": 0.9939,
+      "recall_by_attack@fpr=1%_clean": {
+        "Bot": 0.2945,
+        "DDoS": 1.0,
+        "PortScan": 0.9976
+      },
+      "false_alert_groups_per_hour": 45.6,
+      "op_recall": 0.9938,
+      "op_fpr_raw": 0.0865,
+      "op_fpr_clean": 0.0104,
+      "op_recall_by_attack": {
+        "Bot": 0.2434,
+        "DDoS": 1.0,
+        "PortScan": 0.998
+      }
+    },
+    "Fusion LightGBM + HostBehavior (ours)": {
+      "pr_auc_clean": 0.9958,
+      "recall@fpr=1%_clean": 0.9939,
+      "recall_by_attack@fpr=1%_clean": {
+        "Bot": 0.2168,
+        "DDoS": 1.0,
+        "PortScan": 0.9986
+      },
+      "false_alert_groups_per_hour": 124.6,
+      "op_recall": 0.8531,
+      "op_fpr_raw": 0.0858,
+      "op_fpr_clean": 0.0101,
+      "op_recall_by_attack": {
+        "Bot": 0.271,
+        "DDoS": 0.6815,
+        "PortScan": 0.9986
+      }
+    },
+    "Fusion, static host threshold": {
+      "pr_auc_clean": 0.9958,
+      "recall@fpr=1%_clean": 0.9939,
+      "recall_by_attack@fpr=1%_clean": {
+        "Bot": 0.2168,
+        "DDoS": 1.0,
+        "PortScan": 0.9986
+      },
+      "false_alert_groups_per_hour": 148.0,
+      "op_recall": 0.9943,
+      "op_fpr_raw": 0.0907,
+      "op_fpr_clean": 0.0149,
+      "op_recall_by_attack": {
+        "Bot": 0.2612,
+        "DDoS": 1.0,
+        "PortScan": 0.9988
+      }
+    }
+  }
+}
